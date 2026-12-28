@@ -7,34 +7,30 @@ export default function Home() {
   return (
     <div className="container">
       <Head>
-        <title>Next.js Starter!</title>
+        <title>Ethan's House | Home</title>
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
       <Nav />
       <main>
-        <Header title="Ethan's Website" />
+        <Header title="Welcome!" />
+
         <p className="description">
-          <code>My Wish List</code>
+          <code>Where am I?</code>
         </p>
+
         <p className="description">
-          -Garlic Press
+          You? You're currently on a website made by Ethan, whom you may or may not know. How did you get here? Beats me.
         </p>
+
         <p className="description">
-          -Hot Glue Gun
+          <code>Why did you make this?</code>
         </p>
+
         <p className="description">
-          -LL Bean Mocassins
+          Great question! Vacation breeds boredom and often inspiration, so let's go with that. If you <em>still</em> have questions, go to my <Link href="/about" style={{ color: 'blue', textDecoration: 'underline' }}>About page</Link>.
         </p>
-        <p className="description">
-          -Balance Board
-        </p>
-        <p className="description">
-          -Mini trash can for my sewing table
-        </p>
-        <p className="description">
-          -Printer (not til Christmas)
-        </p>
+
       </main>
 
       <Footer />
