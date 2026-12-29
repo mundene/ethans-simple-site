@@ -15,7 +15,7 @@ export default function Photo() {
       <main>
         <Header title="Ethan's Big Ol' Family CookBook" />
         <p className="Coming Soon!">My caption</p>
-        <img src="/cookbook-cover.JPEG" alt="EBOFC Cover" style={{ maxWidth: '90%', height: 'auto' }} />
+        <img src="/picture.jpg" alt="Describe the picture" style={{ maxWidth: '90%', maxHeight: '60vh', width: 'auto', height: 'auto' }} />
       </main>
 
       <Footer />
