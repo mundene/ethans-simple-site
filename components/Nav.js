@@ -5,6 +5,7 @@ export default function Nav() {
     <nav style={{ display: 'flex', justifyContent: 'center', gap: '2rem', width: '100%', padding: '1rem', borderBottom: '1px solid #eaeaea' }}>
       <Link href="/">Home</Link>
       <Link href="/about">About</Link>
+      <Link href="/cookbook">Recipes</Link>
     </nav>
   )
 }
