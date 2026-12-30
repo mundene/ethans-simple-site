@@ -7,7 +7,7 @@ export default function Photo() {
   return (
     <div className="container">
       <Head>
-        <title>Ethan's House | Recipe Book </title>
+        <title>wEbsitE | Recipe Book </title>
       </Head>
 
       <Nav />
