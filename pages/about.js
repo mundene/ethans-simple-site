@@ -18,7 +18,6 @@ export default function About() {
           I've had to make myself"<br />
           -Shel Silverstein</p>
       </main>
-      </main>
 
       <Footer />
     </div>
