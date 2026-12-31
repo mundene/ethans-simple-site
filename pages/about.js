@@ -7,7 +7,7 @@ export default function About() {
   return (
     <div className="container">
       <Head>
-        <title>wEbsitE | About</title>
+        <title>eSite | About</title>
       </Head>
 
       <Nav />
