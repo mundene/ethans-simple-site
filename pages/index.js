@@ -16,11 +16,6 @@ export default function Home() {
       <main>
         <Header title="electronic Website" />
 
-        <p className="fancy">
-          "Everything in moderation, including moderation"<br />
-          -Oscar Wilde</p>
-      </main>
-
       <Footer />
     </div>
   )

@@ -16,7 +16,7 @@ export default function Photo() {
       <main>
         <Header title="Ethan's Big Ol' Family CookBook" />
         <p className="MyCaption">Enter your e-mail to get a PDF copy. New editions will be sent as they are released.</p>
-        <EmailForm subject="Cookbook sign-up"/>
+        <EmailForm subject="Cookbook sign-up" buttonText="Subscribe"/>
         <img src="/cookbook-cover.JPEG" alt="cover" style={{ maxWidth: '90%', maxHeight: '60vh', width: 'auto', height: 'auto' }} />
       </main>
 

@@ -1,14 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap');
 
 html,
 body {
-  background-color: #90aec4;
+  background-color: #88eac0;
   padding: 0;
   margin: 0;
   font-family: Georgia, serif;
   /* font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell,
     Fira Sans, Droid Sans, Helvetica Neue, sans-serif; */
-  color: #0a220e;
+  color: #0d1527;
 }
 
 * {
@@ -36,8 +36,7 @@ code {
   color: #000000;
   border-radius: 5px;
   padding: 0.75rem;
-  font-family: 'Playfair Display', serif;
-  font-style: italic;
+  font-family: 'Dancing Script', serif;
 }
 
 .container {
