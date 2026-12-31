@@ -13,7 +13,7 @@ export default function About() {
       <Nav />
 
       <main>
-          <p style={{ fontSize: 'clamp(10px, 4vw, 36px)' }} className="fancy">
+          <p style={{ fontSize: 'clamp(10px, 10vw, 36px)' }} className="fancy">
           "But all the magic I have known"<br />
           I've had to make myself"<br />
           -Shel Silverstein</p>

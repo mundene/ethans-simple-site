@@ -2,13 +2,13 @@
 
 html,
 body {
-  background-color: #c4e9d9;
+  background-color: #caf3e1;
   padding: 0;
   margin: 0;
   font-family: Georgia, serif;
   /* font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell,
     Fira Sans, Droid Sans, Helvetica Neue, sans-serif; */
-  color: #071a47;
+  color: #102047;
 }
 
 * {
