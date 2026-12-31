@@ -15,7 +15,7 @@ export default function Home() {
       <Nav />
       <main>
         <Header title="electronic Website" />
-
+      </main>
       <Footer />
     </div>
   )
