@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-export default function EmailForm({ subject }) {
+export default function EmailForm({ subject, buttonText }) {
   const [status, setStatus] = useState('')
 
   async function handleSubmit(e) {
@@ -19,7 +19,7 @@ export default function EmailForm({ subject }) {
       <input type="hidden" name="form-name" value="email-signup" />
       <input type="hidden" name="subject" value={subject} />
       <input type="email" name="email" placeholder="Your email" required style={{ width: '300px', maxWidth: '90vw' }} />
-      <button type="submit">Request</button>
+      <button type="submit">{buttonText}</button>
       <p>{status}</p>
     </form>
   )
