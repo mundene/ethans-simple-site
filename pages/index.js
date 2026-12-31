@@ -8,14 +8,17 @@ export default function Home() {
   return (
     <div className="container">
       <Head>
-        <title>wEbsitE</title>
+        <title>eSite | Home</title>
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
       <Nav />
       <main>
-        <Header title="more coming soon..." />
+        <Header title="electronic Website" />
 
+        <p className="fancy">
+          "Everything in moderation, including moderation"<br />
+          -Oscar Wilde</p>
       </main>
 
       <Footer />
