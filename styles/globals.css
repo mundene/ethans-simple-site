@@ -34,9 +34,11 @@ code {
 .fancy {
   background: #f2dfb0;
   color: #000000;
-  border-radius: 5px;
   padding: 0.75rem;
   font-family: 'Dancing Script', serif;
+  border-radius: 30px;       /* Controls how round the corners are */
+  outline: none; 
+  justify-content: center;
 }
 
 .container {
