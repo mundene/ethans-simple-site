@@ -13,8 +13,7 @@ export default function About() {
       <Nav />
 
       <main>
-        <Header title="About" />
-        <p>.....</p>
+        <Header title="nothing here yet..." />
       </main>
 
       <Footer />
