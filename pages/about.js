@@ -13,7 +13,11 @@ export default function About() {
       <Nav />
 
       <main>
-        <Header title="nothing here yet..." />
+          <p className="fancy">
+          "But all the magic I have known"<br />
+          I've had to make myself"<br />
+          -Shel Silverstein</p>
+      </main>
       </main>
 
       <Footer />
